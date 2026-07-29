@@ -112,6 +112,6 @@ GitHub: https://github.com/AmnaKhattak
 
 
 ## 📄 License
-This project is created for learning and educational purposes.
+
 
 This project is created for learning and educational purposes.
