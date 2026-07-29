@@ -1,0 +1,50 @@
+.ls-3 {
+  letter-spacing: 3px;
+}
+.ls-neg-2 {
+  letter-spacing: -2px;
+}
+.ls-neg-5 {
+  letter-spacing: -5px;
+}
+.text-gold {
+  color: #d4af37 !important;
+}
+.hero-img {
+  height: 500px;
+  object-fit: cover;
+}
+.contact-img {
+  height: 400px;
+  width: 100%;
+  object-fit: cover;
+}
+.form-control {
+  background: #fff !important;
+  border: 1px solid #ddd !important;
+  padding: 10px;
+}
+.form-control:focus {
+  border-color: #d4af37 !important;
+}
+.btn {
+  border-radius: 4px;
+  letter-spacing: 1px;
+}
+.btn-dark {
+  background: #111;
+}
+.btn-dark:hover {
+  background: #d4af37;
+  border-color: #d4af37;
+}
+@media (max-width: 992px) {
+  .display-1 {
+    font-size: 3.5rem !important;
+    letter-spacing: -2px !important;
+  }
+  .hero-img,
+  .contact-img {
+    height: 300px;
+  }
+}
