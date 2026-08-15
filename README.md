@@ -1,4 +1,3 @@
-Bilkul 👍 Main isko **Hospital Management System wale README jaisa professional**, detailed aur attractive bana deta hoon — proper **language/technology stickers (badges)**, features, installation, learning outcomes, project structure aur author section ke saath.
 
 # 🍽️ Restaurant Management System
 
